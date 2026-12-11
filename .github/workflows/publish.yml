@@ -23,7 +23,7 @@ jobs:
           java-version: 11
 
       - name: Cache Build files
-        uses: actions/cache@v3
+        uses: actions/cache@v6
         with:
           path: |
             ~/.konan
