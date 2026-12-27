@@ -66,6 +66,6 @@ jobs:
         with:
           report_paths: '**/TEST-*.xml'
 
-      - uses: codecov/codecov-action@v3
+      - uses: codecov/codecov-action@v7
         with:
           files: "report.xml"
